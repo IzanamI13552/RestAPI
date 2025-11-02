@@ -51,7 +51,7 @@ func (s *Storage) SaveURL(urlToSave string, alias string) (int64, error) {
 			if scanErr := row.Scan(&id); scanErr != nil {
 				return 0, fmt.Errorf("%s: %w", op, scanErr)
 			}
-			return id, fmt.Errorf("%s: alias %q already exists", op, alias)
+			return id, fmt.Errorf("%s: alias %q already exists motherfucker", op, alias)
 		}
 		return 0, fmt.Errorf("%s: %w", op, err)
 	}
